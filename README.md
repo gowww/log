@@ -57,4 +57,4 @@ log.Handle(handler, &log.Options{
 
 ### Colorized
 
-![gowww-log-color](https://gist.githubusercontent.com/0xAHC/0956f6a409162f6fd11bd5631f3a6537/raw/18d2567c6ba031f97748ff77a6f51a454d9398e8/log-color.svg)
+![gowww-log-color](https://gist.githubusercontent.com/0xAHC/0956f6a409162f6fd11bd5631f3a6537/raw/46b165071540a2ff7d72e5d96ef81d1969bd4c71/log-color.svg)
